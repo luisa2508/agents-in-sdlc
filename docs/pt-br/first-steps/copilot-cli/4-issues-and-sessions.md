@@ -20,7 +20,7 @@ Nesta lição, você vai:
 Envie o seguinte prompt:
 
 ```plaintext
-Review the space quiz and create three focused GitHub issues with clear titles, user-focused descriptions, and acceptance criteria. Do not implement them yet.
+Revise o space quiz e crie três issues bem definidas no GitHub, com títulos claros, descrições voltadas ao usuário e critérios de aceitação. Não implemente essas issues ainda.
 ```
 
 ## Trabalhar na primeira issue nesta sessão

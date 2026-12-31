@@ -20,7 +20,7 @@ Nesta lição, você vai:
 Envie o seguinte prompt:
 
 ```plaintext
-Review the space quiz and suggest three focused feature ideas that could each be completed in a short session. Create a separate GitHub issue for each idea with a clear title, user-focused description, and acceptance criteria. Do not implement them yet.
+Revise o space quiz e sugira três ideias de recursos bem definidas que possam ser concluídas em uma sessão curta. Crie uma issue separada no GitHub para cada ideia, com título claro, descrição voltada ao usuário e critérios de aceitação. Não implemente essas ideias ainda.
 ```
 
 Abra **Issues**, revise as três issues e escolha uma que tenha valor claro e um escopo viável.

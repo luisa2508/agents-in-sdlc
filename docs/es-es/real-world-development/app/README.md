@@ -53,7 +53,7 @@ Antes de asistir a este taller, asegúrate de disponer de:
 > Como la aplicación Copilot se ejecuta en tu propio equipo y no en un codespace, la [Lección 0][ex0] explica cómo instalar Node.js y crear tu copia del proyecto antes de instalar la aplicación.
 
 > [!NOTE]
-> Si utilizas Copilot Business o Copilot Enterprise, el administrador debe habilitar la directiva **Copilot CLI** para que puedas utilizar la aplicación.
+> Si utilizas Copilot Business o Copilot Enterprise, el administrador debe mantener habilitada la directiva de la **aplicación GitHub Copilot**. Esta directiva es independiente de la directiva de Copilot CLI.
 
 ## Comenzar
 

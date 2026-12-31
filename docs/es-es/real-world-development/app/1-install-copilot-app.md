@@ -20,7 +20,7 @@ En esta lección:
 Tu equipo está adoptando agentes de IA para abordar una lista creciente de trabajo pendiente. La aplicación Copilot ofrece un único lugar desde el que dirigir ese trabajo: seleccionar incidencias, ejecutar agentes, revisar cambios y combinar solicitudes de incorporación de cambios. En esta lección instalarás y conectarás la aplicación, y aprenderás a iniciar una conversación sobre el proyecto.
 
 > [!NOTE]
-> Se requiere un plan de Copilot válido: Copilot Student o cualquier plan de pago (Pro, Pro+, Business o Enterprise). Si utilizas Copilot Business o Copilot Enterprise, el administrador debe habilitar la directiva **Copilot CLI** para que la aplicación funcione.
+> Se requiere un plan de Copilot válido: Copilot Free, Copilot Student o cualquier plan de pago (Pro, Pro+, Business o Enterprise). Si utilizas Copilot Business o Copilot Enterprise, el administrador debe mantener habilitada la directiva de la **aplicación GitHub Copilot**.
 
 ## Instalar y configurar la aplicación GitHub Copilot
 
@@ -33,12 +33,11 @@ Como cabe esperar, el primer paso para utilizar la aplicación GitHub Copilot es
 
    Si utilizas GitHub Enterprise Server, completa primero la incorporación con tu cuenta en la nube. Después, abre **Settings**, selecciona **Accounts**, selecciona **Add account** y elige **GitHub Enterprise Server**. Sigue las indicaciones para autorizar la aplicación en el navegador, como se describe en la [guía de inicio de sesión en Enterprise Server][ghes-sign-in].
 
-5. Después de autenticarte, se te pedirá que conectes los repositorios. Selecciona el repositorio de Tailspin Toys que acabas de crear, cuyo nombre debería ser `<YOUR_GITHUB_HANDLE>/tailspin-toys`.
-6. Selecciona **Continue** para continuar con la incorporación.
-7. Cuando se te pida que elijas un tema, selecciona el que más te guste y, después, selecciona **Finish**.
-
-> [!NOTE]
-> Si tu copia de Tailspin Toys no aparece automáticamente en la lista, puedes añadirla tras completar el proceso de incorporación en la aplicación. Al finalizar, la aplicación Copilot mostrará la pantalla de inicio. Desde allí, selecciona **Choose from GitHub**, busca el repositorio por su nombre (\<YOUR_GITHUB_HANDLE\>/tailspin-toys) y selecciónalo. El repositorio se añadirá a la aplicación Copilot.
+5. Si el proceso de incorporación ofrece la selección de un repositorio, selecciona el repositorio Tailspin Toys que acabas de crear. También puedes omitir la selección y añadir el proyecto después de completar la incorporación.
+6. Cuando se te pida que elijas un tema, selecciona el que más te guste y, después, finaliza la incorporación.
+7. Busca el repositorio en **Sessions** en la barra lateral. Si ya aparece, no es necesario volver a añadirlo.
+8. Si todavía no está conectado, selecciona **+** junto a **Sessions** para crear una nueva sesión y, después, selecciona **Add GitHub repository**. Introduce el propietario y el nombre del repositorio que anotaste en la lección de requisitos previos.
+9. Confirma que el repositorio aparece en la barra lateral. En el diseño utilizado aquí, las carpetas de repositorios, como `tailspin-toys`, se agrupan dentro de **Sessions**, con las sesiones individuales debajo de cada repositorio.
 
 ## Familiarizarse con el espacio de trabajo
 
@@ -49,8 +48,8 @@ Con el proyecto conectado, dedica un momento a conocer el espacio de trabajo. La
 - **Issues**: tus incidencias, disponibles del mismo modo. Desde aquí puedes examinar y filtrar incidencias e iniciar una sesión a partir de una incidencia.
 - **Automations**: tareas de agente guardadas que se ejecutan según una programación o bajo demanda. Son útiles para gestionar listas de tareas, realizar el mantenimiento periódico del proyecto o delegar otras tareas tediosas. El resumen final enlaza a ellas como siguiente paso, no como otro ejercicio del taller.
 - **Customize**: añade funcionalidades a la aplicación Copilot mediante servidores MCP, plugins, habilidades y otros componentes. Lo utilizarás para configurar MCP de Playwright.
-- **Chats**: conversaciones ligeras para preguntas y lluvias de ideas que no necesitan una rama ni un espacio de trabajo propios. Probarás una al final de esta lección.
-- **Sessions**: donde los agentes realizan su trabajo. Cada sesión se ejecuta en su propio espacio de trabajo aislado, por lo que puedes ejecutar varias a la vez sin que sus cambios entren en conflicto. Iniciarás tu primera sesión en la siguiente lección.
+- **Chats**: conversaciones ligeras para preguntas y lluvias de ideas que no necesitan una rama ni un espacio de trabajo propios. Esta sección aparece después de iniciar tu primer chat. Si no está visible, selecciona **+** junto a **Sessions** para iniciar el primer chat.
+- **Sessions**: agrupa las carpetas de repositorios y sus sesiones de agente. Selecciona un nombre de repositorio, como `tailspin-toys`, para abrir su vista de repositorio o una sesión situada debajo para volver a esa conversación. Cada sesión se ejecuta en su propio espacio de trabajo aislado, por lo que puedes ejecutar varias a la vez sin que sus cambios entren en conflicto. Iniciarás tu primera sesión al añadir las puntuaciones por estrellas.
 
 A lo largo del taller, explorarás el espacio de trabajo.
 
@@ -61,7 +60,7 @@ A lo largo del taller, explorarás el espacio de trabajo.
 
 Prácticamente todos los proyectos tienen trabajo pendiente, y Tailspin Toys no es una excepción. Vamos a explorar la lista de incidencias que se generó al crear el repositorio a partir de la plantilla.
 
-1. Selecciona **Issues** en la barra lateral.
+1. En **Sessions** de la barra lateral, selecciona la carpeta del repositorio Tailspin Toys, no una sesión individual debajo de ella. Después, selecciona **Issues** en la navegación superior del repositorio.
 2. Busca estas incidencias por su título en lugar de dar por hecho su número:
 
    - Allow users to filter games by category and publisher

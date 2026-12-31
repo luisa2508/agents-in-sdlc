@@ -19,7 +19,7 @@ Nesta lição, você vai:
 Envie o seguinte prompt no Copilot Chat:
 
 ```plaintext
-Create a colorful, accessible space exploration quiz with 10 questions in a single index.html. Add a progress bar, score counter, animated correct and incorrect feedback, and a results screen. Use no server or dependencies. Open it in the VS Code integrated browser.
+Crie um quiz de exploração espacial colorido e acessível, com 10 perguntas em um único index.html. Adicione uma barra de progresso, um contador de pontos, feedbacks animados para acertos e erros e uma tela de resultados. Não use servidor nem dependências. Abra-o no navegador integrado do VS Code.
 ```
 
 1. Revise o arquivo gerado no editor.

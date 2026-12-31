@@ -20,7 +20,7 @@ Nesta lição, você vai:
 Envie o seguinte prompt na sessão `space-quiz`:
 
 ```plaintext
-Create a space exploration quiz with 10 questions, a progress bar, score counter, and colorful animated feedback (green for correct, red shake for wrong). Show a results screen with emoji reaction at the end. Center in a narrow column. Single index.html, no server/dependencies. Polished, sans-serif, 14–16px body, prefers-color-scheme. Open in the integrated browser.
+Crie um quiz de exploração espacial com 10 perguntas, uma barra de progresso, um contador de pontos e feedbacks animados e coloridos (verde para acerto, animação vermelha de erro). Exiba uma tela de resultados com uma reação emoji no final. Centralize em uma coluna estreita. Use apenas um único index.html, sem servidor nem dependências. Faça um visual refinado, com fonte sans-serif e texto de 14–16 px, respeitando prefers-color-scheme. Abra no navegador integrado.
 ```
 
 Quando o agente terminar, responda a várias perguntas e confirme que:

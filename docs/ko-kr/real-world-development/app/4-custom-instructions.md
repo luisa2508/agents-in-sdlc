@@ -44,7 +44,7 @@ lastUpdated: 2026-07-09
 1. 이전 레슨의 세션으로 돌아갑니다.
 2. 검토 패널이 표시되지 않으면 오른쪽 위의 **Toggle review panel**을 선택하여 엽니다.
 
-   ![Create PR 오른쪽의 Toggle review panel 버튼을 화살표로 가리키는 GitHub Copilot app 위쪽 도구 모음](../../../_images/app-2-review-panel.png)
+   ![GitHub Copilot app 위쪽 도구 모음에서 Create PR 오른쪽의 Toggle review panel 버튼을 화살표로 가리킨 화면](../../../_images/app-2-review-panel.png)
 
 3. **+** 아이콘을 선택하여 새 캔버스를 패널에서 엽니다.
 4. **Files**를 선택합니다.

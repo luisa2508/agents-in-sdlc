@@ -22,7 +22,7 @@ En esta lección:
 Ejecuta `/delegate` y entrega la siguiente tarea:
 
 ```plaintext
-Delegate this: add a shareable mission report to the space quiz. At the end of a run, generate a compact summary card with the score, a rank title based on the percentage, and the slowest question. Add a Copy result button that puts a short plain-text version on the clipboard. Keep it in the single index.html with no dependencies, keep it keyboard accessible, and report back with what changed.
+Delega esto: añade al cuestionario Space Quiz un informe de misión que pueda compartirse. Al finalizar una ejecución, genera una tarjeta resumen compacta con la puntuación, un título de rango basado en el porcentaje y la pregunta más lenta. Añade un botón Copy result que coloque una breve versión en texto sin formato en el portapapeles. Mantén todo en el único index.html sin dependencias, conserva la accesibilidad mediante el teclado e informa de los cambios realizados.
 ```
 
 1. Sigue trabajando en la sesión principal mientras se ejecuta la tarea delegada.
